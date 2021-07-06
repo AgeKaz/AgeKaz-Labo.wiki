@@ -9,4 +9,3 @@ Microsoft Edgeを消すことによって**ニュースと関心事項**「こ�
 ただし、Windowsの動作にはメリットをもたらしてくれると思います。
 
 Edge Killerは2021/07/06で次期バージョンのEdge Killer 5 が完成しました。
- 次の Edge Killer 6 の開発も開始します。
