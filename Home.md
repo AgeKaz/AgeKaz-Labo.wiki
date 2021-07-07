@@ -1,6 +1,4 @@
-Edge Killer JP公式配布ページ
 AgeKaz Labo
- (AKL)
  です。
 ********
 安心と信頼の日本製のEdge Killer、Edgeを安全に削除します。
