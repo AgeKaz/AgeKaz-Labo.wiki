@@ -10,4 +10,4 @@ Edge Killer 5 系
 ***
 **■最新バージョンEdge Killer**
 
-Edge Killer 7 (EK7.0.0)
+Edge Killer 7 (EK7.0.3)
