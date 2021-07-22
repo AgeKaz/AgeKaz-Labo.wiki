@@ -10,6 +10,4 @@ Edge Killer 4.0 Series 終了
 
 Edge Killer 5.0 Series　　終了
 
-Edge Killer 6.0 Series 終了
-
 Edge Killer 7  2021/07/15 配布開始
