@@ -1,3 +1,0 @@
-Cortana KillerとはWindows10に標準搭載されている、Aiアシスタントを、削除するツールです。
-
-AgeKaz Laboの二代目のソフトウェア。Cortana Killerとして開発が始まります。
