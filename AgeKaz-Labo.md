@@ -88,7 +88,7 @@ Edge Killer軽量化を図り、作成されたソフトウェア。Edge 91の�
 
 ***
 
-Edge Killer 6
+* Edge Killer 6
 
 Edge Killerレガシー由来のデザイン・操作性とEdge Killer 7の多機能性を掛け持ちし、ファイルサイズを大幅に縮小することに成功したEdge Killer。
 立ち位置的にはEdge Killer Liteの後継であり、Edge Killer 7と2をベースとしている
@@ -96,6 +96,11 @@ Edge Killerレガシー由来のデザイン・操作性とEdge Killer 7の多�
 
 ***
 
-Edge Killer
+* Edge Killer
 
 これまで半年にわたり、培ってきたEdge Killerの機能性を一点に集中させ、さらなる機能の追加とEdge Killer 6をベースとして、機能性・軽量性・操作性を最大限に強化し、最終バージョンを飾るEdge Killerに見合った性能を目指し、開発をしていきます。
+
+
+
+
+※1 個人情報収集しないのはあくまでこのAgeKaz Labo公式から配布されるソフトウェアであり、ほかの改ざんされたソフトなどでは情報が収集されるリスクがあります。
